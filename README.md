@@ -44,10 +44,4 @@ Example: Reduce Rotational speed (rpm) by 7% (to 1344.8) 0.97 -> 0.04
 Python, Pandas, NumPy, scikit-learn, DoWhy, NetworkX, Plotly, Streamlit.
 Dataset: AI4I 2020 Predictive Maintenance, UCI (CC BY 4.0). Code written with AI assistance (Claude).
 
-## Demo video script (about 3 minutes)
-1. State the problem (20s).
-2. Health tab: pick a failed record, show risk and reasons.
-3. Causal graph tab: move the window slider.
-4. What-if tab: change torque and tool wear.
-5. Recommendation tab: show the smallest action and confidence.
-6. Evidence tab: metrics, DoWhy estimate, placebo. End with limitations.
+
